@@ -141,6 +141,9 @@
 36. Dec. 2023 Mt. Tanzawa
 37. Dec. 2024 Tojinbo Cliffs
 38. Jan. 2025 Mt. Tsukuba
+39. Mar. - Sep. 2025 EXPO 2025 Osaka
+40. Oct. 2025 Okayama Korakuen Garden
+41. Dec. 2025 Mt. Kumotori
 
 [経県値](https://uub.jp/j.cgi/jxcjrajyfhhcjqcjpqay/)
 
