@@ -145,6 +145,7 @@
 40. Oct. 2025 Okayama Korakuen Garden
 41. Dec. 2025 Mt. Kumotori
 42. Jan. 2026 Shirakawa-go, Kanazawa Kentokuen Garden
+43. Sep. 2026 Tokushima Uzunomichi
 
 [経県値](https://uub.jp/j.cgi/jxcjrajyfhhcjqcjpqay/)
 
